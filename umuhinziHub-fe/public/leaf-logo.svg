@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 48c-7.73 0-14-6.27-14-14 0-7.47 4.03-12.94 16-16 3.87-.96 6.07-1.7 10-6 1.5 3 4 7.33 4 14 0 11.05-8.95 22-16 22Z"
+    fill="url(#leafGradient)"
+    stroke="#bbf7d0"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M16 50c0-4.5 2.34-8.04 6.5-9 5.25-1.19 10.5-3.81 13.5-6.5"
+    stroke="#bbf7d0"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+
